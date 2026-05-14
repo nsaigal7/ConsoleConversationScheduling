@@ -117,4 +117,5 @@ public class ApiClient
         response.EnsureSuccessStatusCode();
         return await response.Content.ReadFromJsonAsync<NotificationResponse>(JsonOpts);
     }
+    
 }
